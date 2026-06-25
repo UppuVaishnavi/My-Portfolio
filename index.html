@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+<<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Uppu Vaishnavi Portfolio</title>
+<title>Samreen Portfolio</title>
 
 <style>
 *{
@@ -94,6 +94,28 @@ section h2{
     margin-bottom:20px;
 }
 
+/* Skills */
+.skills{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skills div{
+    background:#1e293b;
+    padding:15px 25px;
+    border-radius:10px;
+}
+
+/* Projects */
+.projects{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
 .card{
     width:280px;
     background:#1e293b;
@@ -104,11 +126,6 @@ section h2{
 
 .card:hover{
     transform:translateY(-10px);
-}
-
-/* Contact */
-.contact p{
-    margin:10px 0;
 }
 
 footer{
@@ -134,14 +151,64 @@ footer{
 <div class="hero">
     <div>
         <h1>Hi, I'm Uppu Vaishnavi</h1>
-        <h3>Third Year CSE Student</h3>
+        <h3>Final Year CSE Student</h3>
         <p>Passionate about Python, Web Development and Problem Solving.</p>
         <a href="#contact" class="btn">Contact Me</a>
     </div>
 </div>
 
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a Final Year Computer Science Engineering student.
+        I enjoy coding, learning new technologies, and building
+        web applications using HTML, CSS, JavaScript, and Python.
+    </p>
+</section>
 
-    <p>© 2026 Uppu Vaishnavi | Third Year CSE Student</p>
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div>Python</div>
+        <div>HTML</div>
+        <div>CSS</div>
+        <div>JavaScript</div>
+        <div>SQL</div>
+        <div>DSA</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+
+        <div class="card">
+            <h3>Student Management System</h3>
+            <p>Python-based application for managing student records.</p>
+        </div>
+
+        <div class="card">
+            <h3>Ticket Booking System</h3>
+            <p>Developed using Python with booking functionality.</p>
+        </div>
+
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>Responsive website created using HTML and CSS.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: vaishnavi@example.com</p>
+    <p>Phone: +91 XXXXX XXXXX</p>
+    <p>LinkedIn: linkedin.com/in/vaishnavi</p>
+</section>
+
+<footer>
+    <p>© 2026 Uppu Vaishnavi | Final Year CSE Student</p>
 </footer>
 
 </body>
